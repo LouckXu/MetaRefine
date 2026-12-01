@@ -10,7 +10,6 @@
 </p>
 <p align="center">
   <a href="https://arxiv.org/abs/2610.40487">arXiv paper</a> &nbsp; / &nbsp;
-  <a href="https://arxiv.org/pdf/2610.40487">PDF</a> &nbsp; / &nbsp;
   <a href="#quick-start">Quick start</a> &nbsp; / &nbsp;
   <a href="docs/integration.md">Integration guide</a> &nbsp; / &nbsp;
   <a href="#results">Results</a> &nbsp; / &nbsp;
