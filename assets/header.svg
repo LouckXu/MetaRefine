@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="330" viewBox="0 0 1200 330" role="img" aria-labelledby="title desc">
+<title id="title">MetaRefine</title><desc id="desc">Score refinement with multi-level features for image assessment. 51 methods, 21 datasets, 100 configurations.</desc>
+<defs>
+<linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f1f8f3"/><stop offset="1" stop-color="#fcf7f4"/></linearGradient>
+<linearGradient id="green"><stop stop-color="#14633f"/><stop offset="1" stop-color="#69aa79"/></linearGradient>
+<linearGradient id="red"><stop stop-color="#ab3633"/><stop offset="1" stop-color="#e37d69"/></linearGradient>
+</defs>
+<rect width="1200" height="330" rx="20" fill="url(#bg)"/>
+<path d="M0 0H1200" stroke="#2b8151" stroke-width="8"/>
+<g fill="none" stroke="#3d8b5a" opacity=".13"><circle cx="1110" cy="70" r="130"/><circle cx="1110" cy="70" r="95"/><path d="M900 40h180v130H900zM930 70h120v70H930z"/></g>
+<text x="55" y="50" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="3" font-weight="700" fill="#41634c">FROZEN ASSESSOR · LEARNED REFINEMENT</text>
+<text x="53" y="137" font-family="Arial,Helvetica,sans-serif" font-size="82" font-weight="700"><tspan fill="url(#green)">Meta</tspan><tspan fill="url(#red)">Refine</tspan></text>
+<text x="57" y="181" font-family="Arial,Helvetica,sans-serif" font-size="23" fill="#243e32">Score Refinement with Multi-Level Features for Image Assessment</text>
+<text x="57" y="215" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#57665e">Reuse visual representations. Add geometric context. Refine the original score.</text>
+<g font-family="Arial,Helvetica,sans-serif" font-size="15" text-anchor="middle">
+<rect x="57" y="252" width="165" height="37" rx="18" fill="#dceee1"/><text x="139" y="276" fill="#245e3e">51 methods</text>
+<rect x="236" y="252" width="125" height="37" rx="18" fill="#dceee1"/><text x="298" y="276" fill="#245e3e">21 datasets</text>
+<rect x="375" y="252" width="175" height="37" rx="18" fill="#f4e2dc"/><text x="462" y="276" fill="#8e423a">100 configurations</text>
+<rect x="564" y="252" width="170" height="37" rx="18" fill="#fff" stroke="#ccd8cf"/><text x="649" y="276" fill="#47604f">PyTorch · MIT</text>
+</g></svg>

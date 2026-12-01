@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "metarefine"
+version = "0.1.0"
+description = "Score Refinement with Multi-Level Features for Image Assessment"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "MetaRefine authors"}]
+dependencies = ["numpy>=1.26", "torch>=2.5"]
+
+[tool.setuptools]
+packages = ["metarefine"]
