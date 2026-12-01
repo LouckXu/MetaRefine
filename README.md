@@ -100,17 +100,23 @@ Both correlations improve in **84/100** configurations. Mean added parameters: *
 
 ## Method at a glance
 
-```text
-Frozen assessor ──┬── original score s0 ─────────────────────────────┐
-                 └── final + intermediate visual features ──┐       │
-Original H, W ─────── log(HW), log(W/H) ──────────────────────┤       │
-Mapped score q0 ────────────────────────────────────────────┤       │
-                                                           ▼       │
-                                                Train normalization │
-                                                           ▼       │
-                                                3 residual heads   │
-                                                           ▼       ▼
-                                                 mean(delta)/a + s0
+```mermaid
+flowchart TD
+    A["Frozen image assessment model"] --> V["Final + intermediate visual features"]
+    A --> S["Original score s0"]
+    S --> Q["Mapped score q0 = a × s0 + b"]
+    G["Original image H, W"] --> L["Geometry: log(HW), log(W/H)"]
+    V --> N["Concatenate and normalize<br/>using training-set statistics"]
+    L --> N
+    Q --> N
+    N --> R["3 residual heads"]
+    R --> D["Mean residual / a"]
+    D --> O["Refined score = s0 + mean(delta) / a"]
+    S --> O
+    classDef frozen fill:#edf5ef,stroke:#5d8b6b,color:#183c25;
+    classDef refine fill:#fceeed,stroke:#bd7470,color:#64312e;
+    class A,V,S,G,L frozen;
+    class Q,N,R,D,O refine;
 ```
 
 Each head is `Linear(D,64) → SiLU → Dropout(0.5) → Linear(64,1) → ×0.375`. The output layer starts at zero. **The factor 0.375 is an output multiplier, not a correction bound.** Inference averages the heads with dropout disabled; scores are not clipped to the dataset range.
