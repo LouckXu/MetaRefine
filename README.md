@@ -101,7 +101,7 @@ Both correlations improve in **84/100** configurations. Mean added parameters: *
 ## Method at a glance
 
 ```mermaid
-flowchart TD
+flowchart LR
     A["Frozen image assessment model"] --> V["Final + intermediate visual features"]
     A --> S["Original score s0"]
     S --> Q["Mapped score q0 = a × s0 + b"]
