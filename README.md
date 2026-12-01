@@ -9,6 +9,8 @@
   The University of Sydney · Indiana University · The University of Hong Kong
 </p>
 <p align="center">
+  <a href="https://arxiv.org/abs/2610.40487">arXiv paper</a> &nbsp; / &nbsp;
+  <a href="https://arxiv.org/pdf/2610.40487">PDF</a> &nbsp; / &nbsp;
   <a href="#quick-start">Quick start</a> &nbsp; / &nbsp;
   <a href="docs/integration.md">Integration guide</a> &nbsp; / &nbsp;
   <a href="#results">Results</a> &nbsp; / &nbsp;
@@ -157,10 +159,15 @@ If this implementation supports your work, please cite:
 
 ```bibtex
 @misc{xu2026metarefine,
-  title  = {MetaRefine: Score Refinement with Multi-Level Features for Image Assessment},
+  title  = {{MetaRefine}: Score Refinement with Multi-Level Features for Image Assessment},
   author = {Chuanzhi Xu and Chengkun Yue and Haolan Guo and Xuanhua Yin and
             Boyu Wei and Zihan Deng and Qiang Qu and Weidong Cai},
-  year   = {2026}
+  year          = {2026},
+  eprint        = {2610.40487},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CV},
+  doi           = {10.48550/arXiv.2610.40487},
+  url           = {https://arxiv.org/abs/2610.40487}
 }
 ```
 
